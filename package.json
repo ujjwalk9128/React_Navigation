@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@react-navigation/native-stack": "^7.3.25",
+    "firebase": "^12.1.0"
+  }
+}
